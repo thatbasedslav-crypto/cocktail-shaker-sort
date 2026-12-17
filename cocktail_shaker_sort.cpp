@@ -43,5 +43,6 @@ int main(void)
         cocktail_sort(vec);
     } catch(const char* err){
         std::cout<<err<<std::endl;
-    }
+    } catch(...){
+        std::cout<<"An unexpected error occured"<<std::endl;
 }
