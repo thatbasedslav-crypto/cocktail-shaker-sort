@@ -45,4 +45,5 @@ int main(void)
         std::cout<<err<<std::endl;
     } catch(...){
         std::cout<<"An unexpected error occured"<<std::endl;
+    }
 }
